@@ -1,0 +1,19 @@
+// JTS-CloudwareHouse-Android
+group = 'com.jt.cloudwarehouse'
+version = '2.6.1'
+description = 'JTS-CloudwareHouse-Android 云仓库位同步与库存查询 SDK'
+
+android {
+    namespace 'com.jt.cloudwarehouse'
+    compileSdk 34
+    defaultConfig {
+        minSdk 23
+        targetSdk 34
+        consumerProguardFiles 'proguard-rules.pro'
+    }
+}
+
+dependencies {
+    implementation 'androidx.annotation:annotation:1.7.1'
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+}
